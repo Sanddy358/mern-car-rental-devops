@@ -1,0 +1,971 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v22.13.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Asus\Downloads\newcarrental\frontend\.npmrc
+5 silly config load:file:C:\Users\Asus\.npmrc
+6 silly config load:file:C:\Users\Asus\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install vite@latest @vitejs/plugin-react@latest
+8 verbose argv "install" "vite@latest" "@vitejs/plugin-react@latest" "--cache" "..\\.npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Asus\Downloads\newcarrental\.npm-cache\_logs\2026-05-30T14_18_40_394Z-
+10 verbose logfile C:\Users\Asus\Downloads\newcarrental\.npm-cache\_logs\2026-05-30T14_18_40_394Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2197815296 maxSize:549453824 maxEntrySize:274726912
+13 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+14 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+15 http cache https://registry.npmjs.org/@vitejs%2fplugin-react 31ms (cache hit)
+16 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react set size:113751 disposed:false
+17 http cache https://registry.npmjs.org/vite 39ms (cache hit)
+18 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2249718 disposed:false
+19 silly idealTree buildDeps
+20 silly fetch manifest @vitejs/plugin-react@6.0.2
+21 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+22 http cache https://registry.npmjs.org/@vitejs%2fplugin-react 6ms (cache hit)
+23 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fplugin-react set size:267531 disposed:false
+24 silly fetch manifest @rolldown/plugin-babel@^0.1.7 || ^0.2.0
+25 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fplugin-babel cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fplugin-babel 559ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fplugin-babel set size:undefined disposed:false
+28 silly fetch manifest @babel/core@^7.29.0 || ^8.0.0-rc.1
+29 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+30 http cache https://registry.npmjs.org/@babel%2fcore 6ms (cache hit)
+31 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:779631 disposed:false
+32 silly fetch manifest @babel/plugin-transform-runtime@^7.29.0 || ^8.0.0-rc.1
+33 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-runtime cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/@babel%2fplugin-transform-runtime 317ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/@babel%2fplugin-transform-runtime set size:undefined disposed:false
+36 silly fetch manifest @babel/runtime@^7.27.0 || ^8.0.0-rc.1
+37 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime cache-miss
+38 http cache https://registry.npmjs.org/@babel%2fruntime 11ms (cache hit)
+39 silly packumentCache full:https://registry.npmjs.org/@babel%2fruntime set size:3455431 disposed:false
+40 silly fetch manifest rolldown@^1.0.0-rc.5
+41 silly packumentCache full:https://registry.npmjs.org/rolldown cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/rolldown 415ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/rolldown set size:undefined disposed:false
+44 silly fetch manifest vite@8.0.14
+45 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+46 http cache https://registry.npmjs.org/vite 78ms (cache hit)
+47 silly packumentCache full:https://registry.npmjs.org/vite set size:38843326 disposed:false
+48 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+49 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+50 http cache https://registry.npmjs.org/@types%2fnode 27ms (cache hit)
+51 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11015753 disposed:false
+52 silly fetch manifest @vitejs/devtools@^0.1.18
+53 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@vitejs%2fdevtools 93ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/@vitejs%2fdevtools set size:undefined disposed:false
+56 silly fetch manifest esbuild@^0.27.0 || ^0.28.0
+57 silly packumentCache full:https://registry.npmjs.org/esbuild cache-miss
+58 http cache https://registry.npmjs.org/esbuild 7ms (cache hit)
+59 silly packumentCache full:https://registry.npmjs.org/esbuild set size:1254708 disposed:false
+60 silly fetch manifest jiti@>=1.21.0
+61 silly packumentCache full:https://registry.npmjs.org/jiti cache-miss
+62 http cache https://registry.npmjs.org/jiti 4ms (cache hit)
+63 silly packumentCache full:https://registry.npmjs.org/jiti set size:387989 disposed:false
+64 silly fetch manifest less@^4.0.0
+65 silly packumentCache full:https://registry.npmjs.org/less cache-miss
+66 http cache https://registry.npmjs.org/less 5ms (cache hit)
+67 silly packumentCache full:https://registry.npmjs.org/less set size:461684 disposed:false
+68 silly fetch manifest sass@^1.70.0
+69 silly packumentCache full:https://registry.npmjs.org/sass cache-miss
+70 http cache https://registry.npmjs.org/sass 6ms (cache hit)
+71 silly packumentCache full:https://registry.npmjs.org/sass set size:728345 disposed:false
+72 silly fetch manifest sass-embedded@^1.70.0
+73 silly packumentCache full:https://registry.npmjs.org/sass-embedded cache-miss
+74 http cache https://registry.npmjs.org/sass-embedded 4ms (cache hit)
+75 silly packumentCache full:https://registry.npmjs.org/sass-embedded set size:419718 disposed:false
+76 silly fetch manifest stylus@>=0.54.8
+77 silly packumentCache full:https://registry.npmjs.org/stylus cache-miss
+78 http cache https://registry.npmjs.org/stylus 4ms (cache hit)
+79 silly packumentCache full:https://registry.npmjs.org/stylus set size:286766 disposed:false
+80 silly fetch manifest sugarss@^5.0.0
+81 silly packumentCache full:https://registry.npmjs.org/sugarss cache-miss
+82 http cache https://registry.npmjs.org/sugarss 4ms (cache hit)
+83 silly packumentCache full:https://registry.npmjs.org/sugarss set size:44975 disposed:false
+84 silly fetch manifest postcss@^8.3.3
+85 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+86 http cache https://registry.npmjs.org/postcss 5ms (cache hit)
+87 silly packumentCache full:https://registry.npmjs.org/postcss set size:723316 disposed:false
+88 silly fetch manifest terser@^5.16.0
+89 silly packumentCache full:https://registry.npmjs.org/terser cache-miss
+90 http cache https://registry.npmjs.org/terser 9ms (cache hit)
+91 silly packumentCache full:https://registry.npmjs.org/terser set size:803566 disposed:false
+92 silly fetch manifest tsx@^4.8.1
+93 silly packumentCache full:https://registry.npmjs.org/tsx cache-miss
+94 http cache https://registry.npmjs.org/tsx 4ms (cache hit)
+95 silly packumentCache full:https://registry.npmjs.org/tsx set size:302158 disposed:false
+96 silly fetch manifest yaml@^2.4.2
+97 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+98 http cache https://registry.npmjs.org/yaml 5ms (cache hit)
+99 silly packumentCache full:https://registry.npmjs.org/yaml set size:385754 disposed:false
+100 silly fetch manifest babel-plugin-react-compiler@^1.0.0
+101 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler cache-miss
+102 http fetch GET 200 https://registry.npmjs.org/babel-plugin-react-compiler 231ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/babel-plugin-react-compiler set size:undefined disposed:false
+104 silly placeDep ROOT @vitejs/plugin-react@6.0.2 REPLACE for: new-car-rental-frontend@1.0.0 want: 6.0.2
+105 silly placeDep ROOT vite@8.0.14 OK for: @vitejs/plugin-react@6.0.2 want: ^8.0.0
+106 silly placeDep ROOT vite@8.0.14 REPLACE for: new-car-rental-frontend@1.0.0 want: 8.0.14
+107 silly fetch manifest @rolldown/pluginutils@^1.0.0
+108 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils cache-miss
+109 silly fetch manifest lightningcss@^1.32.0
+110 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+111 silly fetch manifest picomatch@^4.0.4
+112 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+113 silly fetch manifest postcss@^8.5.15
+114 silly packumentCache full:https://registry.npmjs.org/postcss cache-hit
+115 silly fetch manifest rolldown@1.0.2
+116 silly packumentCache full:https://registry.npmjs.org/rolldown cache-miss
+117 silly fetch manifest tinyglobby@^0.2.16
+118 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+119 silly fetch manifest fsevents@~2.3.3
+120 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+121 silly fetch manifest lightningcss@^1.32.0
+122 silly packumentCache full:https://registry.npmjs.org/lightningcss cache-miss
+123 silly fetch manifest picomatch@^4.0.4
+124 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+125 silly fetch manifest postcss@^8.5.15
+126 silly packumentCache full:https://registry.npmjs.org/postcss cache-hit
+127 silly fetch manifest rolldown@1.0.2
+128 silly packumentCache full:https://registry.npmjs.org/rolldown cache-miss
+129 silly fetch manifest tinyglobby@^0.2.16
+130 silly packumentCache full:https://registry.npmjs.org/tinyglobby cache-miss
+131 silly fetch manifest fsevents@~2.3.3
+132 silly packumentCache full:https://registry.npmjs.org/fsevents cache-miss
+133 http cache https://registry.npmjs.org/lightningcss 22ms (cache hit)
+134 silly packumentCache full:https://registry.npmjs.org/lightningcss set size:186753 disposed:false
+135 http cache https://registry.npmjs.org/@rolldown%2fpluginutils 25ms (cache hit)
+136 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fpluginutils set size:300388 disposed:false
+137 http cache https://registry.npmjs.org/fsevents 27ms (cache hit)
+138 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+139 http cache https://registry.npmjs.org/picomatch 31ms (cache hit)
+140 silly packumentCache full:https://registry.npmjs.org/picomatch set size:126376 disposed:false
+141 http cache https://registry.npmjs.org/rolldown 36ms (cache hit)
+142 silly packumentCache full:https://registry.npmjs.org/rolldown set size:3719255 disposed:false
+143 http cache https://registry.npmjs.org/picomatch 54ms (cache hit)
+144 silly packumentCache full:https://registry.npmjs.org/picomatch set size:126376 disposed:false
+145 silly packumentCache full:https://registry.npmjs.org/picomatch dispose
+146 http cache https://registry.npmjs.org/lightningcss 56ms (cache hit)
+147 silly packumentCache full:https://registry.npmjs.org/lightningcss set size:186753 disposed:false
+148 silly packumentCache full:https://registry.npmjs.org/lightningcss dispose
+149 http cache https://registry.npmjs.org/fsevents 51ms (cache hit)
+150 silly packumentCache full:https://registry.npmjs.org/fsevents set size:182472 disposed:false
+151 silly packumentCache full:https://registry.npmjs.org/fsevents dispose
+152 http cache https://registry.npmjs.org/rolldown 65ms (cache hit)
+153 silly packumentCache full:https://registry.npmjs.org/rolldown set size:3719255 disposed:false
+154 http fetch GET 200 https://registry.npmjs.org/tinyglobby 97ms (cache miss)
+155 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:undefined disposed:false
+156 http fetch GET 200 https://registry.npmjs.org/tinyglobby 160ms (cache miss)
+157 silly packumentCache full:https://registry.npmjs.org/tinyglobby set size:undefined disposed:false
+158 silly placeDep ROOT @rolldown/pluginutils@1.0.1 OK for: @vitejs/plugin-react@6.0.2 want: ^1.0.0
+159 silly placeDep ROOT fsevents@2.3.3 OK for: vite@8.0.14 want: ~2.3.3
+160 silly placeDep ROOT lightningcss@1.32.0 OK for: vite@8.0.14 want: ^1.32.0
+161 silly placeDep ROOT picomatch@4.0.4 OK for: vite@8.0.14 want: ^4.0.4
+162 silly placeDep ROOT postcss@8.5.15 OK for: vite@8.0.14 want: ^8.5.15
+163 silly placeDep ROOT rolldown@1.0.2 OK for: vite@8.0.14 want: 1.0.2
+164 silly placeDep ROOT tinyglobby@0.2.16 OK for: vite@8.0.14 want: ^0.2.16
+165 silly fetch manifest detect-libc@^2.0.3
+166 silly packumentCache full:https://registry.npmjs.org/detect-libc cache-miss
+167 silly fetch manifest lightningcss-darwin-x64@1.32.0
+168 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 cache-miss
+169 silly fetch manifest lightningcss-linux-x64-gnu@1.32.0
+170 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu cache-miss
+171 silly fetch manifest lightningcss-win32-x64-msvc@1.32.0
+172 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-x64-msvc cache-miss
+173 silly fetch manifest lightningcss-win32-arm64-msvc@1.32.0
+174 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc cache-miss
+175 silly fetch manifest lightningcss-darwin-arm64@1.32.0
+176 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 cache-miss
+177 silly fetch manifest lightningcss-linux-arm64-gnu@1.32.0
+178 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu cache-miss
+179 silly fetch manifest lightningcss-linux-arm-gnueabihf@1.32.0
+180 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf cache-miss
+181 silly fetch manifest lightningcss-linux-arm64-musl@1.32.0
+182 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl cache-miss
+183 silly fetch manifest lightningcss-linux-x64-musl@1.32.0
+184 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl cache-miss
+185 silly fetch manifest lightningcss-freebsd-x64@1.32.0
+186 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 cache-miss
+187 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-x64 51ms (cache miss)
+188 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-x64 set size:undefined disposed:false
+189 silly fetch manifest lightningcss-android-arm64@1.32.0
+190 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 cache-miss
+191 http fetch GET 200 https://registry.npmjs.org/detect-libc 88ms (cache miss)
+192 silly packumentCache full:https://registry.npmjs.org/detect-libc set size:undefined disposed:false
+193 silly fetch manifest nanoid@^3.3.12
+194 silly packumentCache full:https://registry.npmjs.org/nanoid cache-miss
+195 http cache https://registry.npmjs.org/nanoid 6ms (cache hit)
+196 silly packumentCache full:https://registry.npmjs.org/nanoid set size:310559 disposed:false
+197 silly fetch manifest picocolors@^1.1.1
+198 silly packumentCache full:https://registry.npmjs.org/picocolors cache-miss
+199 http cache https://registry.npmjs.org/picocolors 4ms (cache hit)
+200 silly packumentCache full:https://registry.npmjs.org/picocolors set size:16648 disposed:false
+201 silly fetch manifest source-map-js@^1.2.1
+202 silly packumentCache full:https://registry.npmjs.org/source-map-js cache-miss
+203 http cache https://registry.npmjs.org/source-map-js 8ms (cache hit)
+204 silly packumentCache full:https://registry.npmjs.org/source-map-js set size:62640 disposed:false
+205 silly fetch manifest @oxc-project/types@=0.132.0
+206 silly packumentCache full:https://registry.npmjs.org/@oxc-project%2ftypes cache-miss
+207 http fetch GET 200 https://registry.npmjs.org/lightningcss-android-arm64 86ms (cache miss)
+208 silly packumentCache full:https://registry.npmjs.org/lightningcss-android-arm64 set size:undefined disposed:false
+209 silly fetch manifest @rolldown/binding-darwin-x64@1.0.2
+210 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 cache-miss
+211 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc 153ms (cache miss)
+212 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-x64-msvc set size:undefined disposed:false
+213 silly fetch manifest @rolldown/binding-freebsd-x64@1.0.2
+214 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 cache-miss
+215 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-arm64-msvc 159ms (cache miss)
+216 silly packumentCache full:https://registry.npmjs.org/lightningcss-win32-arm64-msvc set size:undefined disposed:false
+217 silly fetch manifest @rolldown/binding-wasm32-wasi@1.0.2
+218 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi cache-miss
+219 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-gnu 161ms (cache miss)
+220 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-gnu set size:undefined disposed:false
+221 silly fetch manifest @rolldown/binding-darwin-arm64@1.0.2
+222 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 cache-miss
+223 http fetch GET 200 https://registry.npmjs.org/lightningcss-darwin-arm64 163ms (cache miss)
+224 silly packumentCache full:https://registry.npmjs.org/lightningcss-darwin-arm64 set size:undefined disposed:false
+225 silly fetch manifest @rolldown/binding-android-arm64@1.0.2
+226 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 cache-miss
+227 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-x64-musl 173ms (cache miss)
+228 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-x64-musl set size:undefined disposed:false
+229 silly fetch manifest @rolldown/binding-linux-x64-gnu@1.0.2
+230 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu cache-miss
+231 http fetch GET 200 https://registry.npmjs.org/lightningcss-freebsd-x64 209ms (cache miss)
+232 silly packumentCache full:https://registry.npmjs.org/lightningcss-freebsd-x64 set size:undefined disposed:false
+233 silly fetch manifest @rolldown/binding-linux-x64-musl@1.0.2
+234 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl cache-miss
+235 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf 289ms (cache miss)
+236 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm-gnueabihf set size:undefined disposed:false
+237 silly fetch manifest @rolldown/binding-win32-x64-msvc@1.0.2
+238 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc cache-miss
+239 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-musl 438ms (cache miss)
+240 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-musl set size:undefined disposed:false
+241 silly fetch manifest @rolldown/binding-linux-arm64-gnu@1.0.2
+242 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu cache-miss
+243 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 296ms (cache miss)
+244 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-freebsd-x64 set size:undefined disposed:false
+245 silly fetch manifest @rolldown/binding-linux-ppc64-gnu@1.0.2
+246 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu cache-miss
+247 http fetch GET 200 https://registry.npmjs.org/lightningcss-linux-arm64-gnu 463ms (cache miss)
+248 silly packumentCache full:https://registry.npmjs.org/lightningcss-linux-arm64-gnu set size:undefined disposed:false
+249 silly fetch manifest @rolldown/binding-linux-s390x-gnu@1.0.2
+250 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu cache-miss
+251 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 305ms (cache miss)
+252 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-android-arm64 set size:undefined disposed:false
+253 silly fetch manifest @rolldown/binding-linux-arm64-musl@1.0.2
+254 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl cache-miss
+255 http fetch GET 200 https://registry.npmjs.org/@oxc-project%2ftypes 411ms (cache miss)
+256 silly packumentCache full:https://registry.npmjs.org/@oxc-project%2ftypes set size:undefined disposed:false
+257 silly fetch manifest @rolldown/binding-win32-arm64-msvc@1.0.2
+258 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc cache-miss
+259 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu 390ms (cache miss)
+260 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-gnu set size:undefined disposed:false
+261 silly fetch manifest @rolldown/binding-openharmony-arm64@1.0.2
+262 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 cache-miss
+263 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu 332ms (cache miss)
+264 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-ppc64-gnu set size:undefined disposed:false
+265 silly fetch manifest @rolldown/binding-linux-arm-gnueabihf@1.0.2
+266 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf cache-miss
+267 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl 606ms (cache miss)
+268 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-x64-musl set size:undefined disposed:false
+269 silly fetch manifest fdir@^6.5.0
+270 silly packumentCache full:https://registry.npmjs.org/fdir cache-miss
+271 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu 384ms (cache miss)
+272 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-s390x-gnu set size:undefined disposed:false
+273 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc 575ms (cache miss)
+274 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-x64-msvc set size:undefined disposed:false
+275 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi 723ms (cache miss)
+276 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-wasm32-wasi set size:undefined disposed:false
+277 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 426ms (cache miss)
+278 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-openharmony-arm64 set size:undefined disposed:false
+279 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc 620ms (cache miss)
+280 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-win32-arm64-msvc set size:undefined disposed:false
+281 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 1018ms (cache miss)
+282 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-arm64 set size:undefined disposed:false
+283 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf 404ms (cache miss)
+284 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm-gnueabihf set size:undefined disposed:false
+285 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu 940ms (cache miss)
+286 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-gnu set size:undefined disposed:false
+287 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 1315ms (cache miss)
+288 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-darwin-x64 set size:undefined disposed:false
+289 http fetch GET 200 https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl 1015ms (cache miss)
+290 silly packumentCache full:https://registry.npmjs.org/@rolldown%2fbinding-linux-arm64-musl set size:undefined disposed:false
+291 http fetch GET 200 https://registry.npmjs.org/fdir 1580ms (cache miss)
+292 silly packumentCache full:https://registry.npmjs.org/fdir set size:undefined disposed:false
+293 silly placeDep ROOT detect-libc@2.1.2 OK for: lightningcss@1.32.0 want: ^2.0.3
+294 silly placeDep ROOT lightningcss-android-arm64@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+295 silly placeDep ROOT lightningcss-darwin-arm64@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+296 silly placeDep ROOT lightningcss-darwin-x64@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+297 silly placeDep ROOT lightningcss-freebsd-x64@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+298 silly placeDep ROOT lightningcss-linux-arm-gnueabihf@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+299 silly placeDep ROOT lightningcss-linux-arm64-gnu@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+300 silly placeDep ROOT lightningcss-linux-arm64-musl@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+301 silly placeDep ROOT lightningcss-linux-x64-gnu@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+302 silly placeDep ROOT lightningcss-linux-x64-musl@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+303 silly placeDep ROOT lightningcss-win32-arm64-msvc@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+304 silly placeDep ROOT lightningcss-win32-x64-msvc@1.32.0 OK for: lightningcss@1.32.0 want: 1.32.0
+305 silly placeDep ROOT nanoid@3.3.12 OK for: postcss@8.5.15 want: ^3.3.12
+306 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.15 want: ^1.1.1
+307 silly placeDep ROOT source-map-js@1.2.1 OK for: postcss@8.5.15 want: ^1.2.1
+308 silly placeDep ROOT @oxc-project/types@0.132.0 OK for: rolldown@1.0.2 want: =0.132.0
+309 silly placeDep ROOT @rolldown/binding-android-arm64@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+310 silly placeDep ROOT @rolldown/binding-darwin-arm64@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+311 silly placeDep ROOT @rolldown/binding-darwin-x64@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+312 silly placeDep ROOT @rolldown/binding-freebsd-x64@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+313 silly placeDep ROOT @rolldown/binding-linux-arm-gnueabihf@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+314 silly placeDep ROOT @rolldown/binding-linux-arm64-gnu@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+315 silly placeDep ROOT @rolldown/binding-linux-arm64-musl@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+316 silly placeDep ROOT @rolldown/binding-linux-ppc64-gnu@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+317 silly placeDep ROOT @rolldown/binding-linux-s390x-gnu@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+318 silly placeDep ROOT @rolldown/binding-linux-x64-gnu@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+319 silly placeDep ROOT @rolldown/binding-linux-x64-musl@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+320 silly placeDep ROOT @rolldown/binding-openharmony-arm64@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+321 silly placeDep ROOT @rolldown/binding-wasm32-wasi@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+322 silly placeDep ROOT @rolldown/binding-win32-arm64-msvc@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+323 silly placeDep ROOT @rolldown/binding-win32-x64-msvc@1.0.2 OK for: rolldown@1.0.2 want: 1.0.2
+324 silly fetch manifest @emnapi/core@1.10.0
+325 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore cache-miss
+326 silly fetch manifest @emnapi/runtime@1.10.0
+327 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+328 silly fetch manifest @napi-rs/wasm-runtime@^1.1.4
+329 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime cache-miss
+330 http fetch GET 200 https://registry.npmjs.org/@napi-rs%2fwasm-runtime 268ms (cache miss)
+331 silly packumentCache full:https://registry.npmjs.org/@napi-rs%2fwasm-runtime set size:undefined disposed:false
+332 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 270ms (cache miss)
+333 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+334 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fcore 272ms (cache miss)
+335 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fcore set size:undefined disposed:false
+336 silly placeDep ROOT @emnapi/core@1.10.0 OK for: @rolldown/binding-wasm32-wasi@1.0.2 want: 1.10.0
+337 silly placeDep ROOT @emnapi/runtime@1.10.0 OK for: @rolldown/binding-wasm32-wasi@1.0.2 want: 1.10.0
+338 silly placeDep ROOT @napi-rs/wasm-runtime@1.1.4 OK for: @rolldown/binding-wasm32-wasi@1.0.2 want: ^1.1.4
+339 silly fetch manifest tslib@^2.4.0
+340 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+341 silly fetch manifest @emnapi/wasi-threads@1.2.1
+342 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads cache-miss
+343 silly fetch manifest tslib@^2.4.0
+344 silly packumentCache full:https://registry.npmjs.org/tslib cache-miss
+345 silly fetch manifest @tybys/wasm-util@^0.10.1
+346 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util cache-miss
+347 http cache https://registry.npmjs.org/tslib 8ms (cache hit)
+348 silly packumentCache full:https://registry.npmjs.org/tslib set size:108760 disposed:false
+349 http cache https://registry.npmjs.org/tslib 10ms (cache hit)
+350 silly packumentCache full:https://registry.npmjs.org/tslib set size:108760 disposed:false
+351 silly packumentCache full:https://registry.npmjs.org/tslib dispose
+352 http fetch GET 200 https://registry.npmjs.org/@tybys%2fwasm-util 277ms (cache miss)
+353 silly packumentCache full:https://registry.npmjs.org/@tybys%2fwasm-util set size:undefined disposed:false
+354 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fwasi-threads 337ms (cache miss)
+355 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fwasi-threads set size:undefined disposed:false
+356 silly placeDep ROOT @emnapi/wasi-threads@1.2.1 OK for: @emnapi/core@1.10.0 want: 1.2.1
+357 silly placeDep ROOT tslib@2.8.1 OK for: @emnapi/core@1.10.0 want: ^2.4.0
+358 silly placeDep ROOT @tybys/wasm-util@0.10.2 OK for: @napi-rs/wasm-runtime@1.1.4 want: ^0.10.1
+359 silly placeDep ROOT fdir@6.5.0 OK for: tinyglobby@0.2.16 want: ^6.5.0
+360 silly reify mark retired [
+360 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\code-frame'
+360 silly reify ]
+361 silly reify mark retired [
+361 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\compat-data'
+361 silly reify ]
+362 silly reify mark retired [
+362 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\core'
+362 silly reify ]
+363 silly reify mark retired [
+363 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\generator'
+363 silly reify ]
+364 silly reify mark retired [
+364 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-compilation-targets'
+364 silly reify ]
+365 silly reify mark retired [
+365 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-globals'
+365 silly reify ]
+366 silly reify mark retired [
+366 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-module-imports'
+366 silly reify ]
+367 silly reify mark retired [
+367 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-module-transforms'
+367 silly reify ]
+368 silly reify mark retired [
+368 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-plugin-utils'
+368 silly reify ]
+369 silly reify mark retired [
+369 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-string-parser'
+369 silly reify ]
+370 silly reify mark retired [
+370 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-validator-identifier'
+370 silly reify ]
+371 silly reify mark retired [
+371 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-validator-option'
+371 silly reify ]
+372 silly reify mark retired [
+372 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helpers'
+372 silly reify ]
+373 silly reify mark retired [
+373 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\parser',
+373 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser',
+373 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser.cmd',
+373 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser.ps1'
+373 silly reify ]
+374 silly reify mark retired [
+374 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\plugin-transform-react-jsx-self'
+374 silly reify ]
+375 silly reify mark retired [
+375 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\plugin-transform-react-jsx-source'
+375 silly reify ]
+376 silly reify mark retired [
+376 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\template'
+376 silly reify ]
+377 silly reify mark retired [
+377 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\traverse'
+377 silly reify ]
+378 silly reify mark retired [
+378 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\types'
+378 silly reify ]
+379 silly reify mark retired [
+379 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@esbuild\\win32-x64'
+379 silly reify ]
+380 silly reify mark retired [
+380 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\gen-mapping'
+380 silly reify ]
+381 silly reify mark retired [
+381 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\remapping'
+381 silly reify ]
+382 silly reify mark retired [
+382 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\resolve-uri'
+382 silly reify ]
+383 silly reify mark retired [
+383 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\sourcemap-codec'
+383 silly reify ]
+384 silly reify mark retired [
+384 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\trace-mapping'
+384 silly reify ]
+385 silly reify mark retired [
+385 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\pluginutils'
+385 silly reify ]
+386 silly reify mark retired [
+386 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\rollup-win32-x64-gnu'
+386 silly reify ]
+387 silly reify mark retired [
+387 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\rollup-win32-x64-msvc'
+387 silly reify ]
+388 silly reify mark retired [
+388 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__core'
+388 silly reify ]
+389 silly reify mark retired [
+389 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__generator'
+389 silly reify ]
+390 silly reify mark retired [
+390 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__template'
+390 silly reify ]
+391 silly reify mark retired [
+391 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__traverse'
+391 silly reify ]
+392 silly reify mark retired [
+392 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\estree'
+392 silly reify ]
+393 silly reify mark retired [
+393 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@vitejs\\plugin-react'
+393 silly reify ]
+394 silly reify mark retired [
+394 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\baseline-browser-mapping',
+394 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping',
+394 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+394 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+394 silly reify ]
+395 silly reify mark retired [
+395 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\browserslist',
+395 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist',
+395 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist.cmd',
+395 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist.ps1'
+395 silly reify ]
+396 silly reify mark retired [
+396 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\caniuse-lite'
+396 silly reify ]
+397 silly reify mark retired [
+397 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\convert-source-map'
+397 silly reify ]
+398 silly reify mark retired [
+398 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\debug'
+398 silly reify ]
+399 silly reify mark retired [
+399 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\electron-to-chromium'
+399 silly reify ]
+400 silly reify mark retired [
+400 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\esbuild',
+400 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild',
+400 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild.cmd',
+400 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild.ps1'
+400 silly reify ]
+401 silly reify mark retired [
+401 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\escalade'
+401 silly reify ]
+402 silly reify mark retired [
+402 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\gensync'
+402 silly reify ]
+403 silly reify mark retired [
+403 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\jsesc',
+403 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc',
+403 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc.cmd',
+403 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc.ps1'
+403 silly reify ]
+404 silly reify mark retired [
+404 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\json5',
+404 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5',
+404 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5.cmd',
+404 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5.ps1'
+404 silly reify ]
+405 silly reify mark retired [
+405 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lru-cache'
+405 silly reify ]
+406 silly reify mark retired [
+406 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\ms'
+406 silly reify ]
+407 silly reify mark retired [
+407 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\node-releases'
+407 silly reify ]
+408 silly reify mark retired [
+408 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\react-refresh'
+408 silly reify ]
+409 silly reify mark retired [
+409 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\rollup',
+409 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup',
+409 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup.cmd',
+409 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup.ps1'
+409 silly reify ]
+410 silly reify mark retired [
+410 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\semver',
+410 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver',
+410 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver.cmd',
+410 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver.ps1'
+410 silly reify ]
+411 silly reify mark retired [
+411 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\update-browserslist-db',
+411 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db',
+411 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db.cmd',
+411 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db.ps1'
+411 silly reify ]
+412 silly reify mark retired [
+412 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\vite',
+412 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite',
+412 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite.cmd',
+412 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite.ps1'
+412 silly reify ]
+413 silly reify mark retired [
+413 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\yallist'
+413 silly reify ]
+414 silly reify moves {
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\code-frame': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.code-frame-dbDkVfKv',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\compat-data': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.compat-data-8jWJfswN',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\core': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.core-FMuVs3GU',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\generator': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.generator-anAz2IXL',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-compilation-targets': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-compilation-targets-hKUqWu6l',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-globals': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-globals-dD4FIR7G',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-module-imports': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-module-imports-fvI6Lc00',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-module-transforms': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-module-transforms-o2nkcOxf',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-plugin-utils': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-plugin-utils-kSeRTx2R',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-string-parser': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-string-parser-bRAHW0hr',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-validator-identifier': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-validator-identifier-yrnqaL0V',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helper-validator-option': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helper-validator-option-SbewLJEZ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\helpers': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.helpers-faD4emIl',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\parser': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.parser-Qg9pcMLO',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.parser-ovK1KFTH',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.parser.cmd-5eE9VKJI',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\parser.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.parser.ps1-TEcuUiRY',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\plugin-transform-react-jsx-self': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.plugin-transform-react-jsx-self-I7uxqelJ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\plugin-transform-react-jsx-source': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.plugin-transform-react-jsx-source-uswenfSU',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\template': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.template-J5yd40hZ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\traverse': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.traverse-k5652xS9',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\types': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@babel\\.types-qugKXXe8',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@esbuild\\win32-x64': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@esbuild\\.win32-x64-M3c35M6X',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\gen-mapping': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\.gen-mapping-UlecWnJO',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\remapping': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\.remapping-l0oNyWmX',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\resolve-uri': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\.resolve-uri-ao3EDSLu',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\sourcemap-codec': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\.sourcemap-codec-5CpQvSgI',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\trace-mapping': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@jridgewell\\.trace-mapping-iMUHgGxJ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\pluginutils': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\.pluginutils-LxKYB997',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\rollup-win32-x64-gnu': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\.rollup-win32-x64-gnu-K8keCHiA',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\rollup-win32-x64-msvc': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rollup\\.rollup-win32-x64-msvc-7QU3WXy8',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__core': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\.babel__core-HGLEl2XW',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__generator': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\.babel__generator-3g7dGPXh',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__template': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\.babel__template-kF9nWAXa',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\babel__traverse': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\.babel__traverse-lCi9581A',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\estree': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@types\\.estree-GecJh4nq',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@vitejs\\plugin-react': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@vitejs\\.plugin-react-cY1AJNso',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\baseline-browser-mapping': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.baseline-browser-mapping-cY3tK59M',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.baseline-browser-mapping-xczdRviZ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.baseline-browser-mapping.cmd-gf5b9OaE',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.baseline-browser-mapping.ps1-lxkpjli8',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\browserslist': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.browserslist-vlt5m0HD',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.browserslist-afrImz6p',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.browserslist.cmd-wEXqumIV',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\browserslist.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.browserslist.ps1-3yqBPBWk',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\caniuse-lite': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.caniuse-lite-j6da62z0',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\convert-source-map': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.convert-source-map-qtEU5U2X',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\debug': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.debug-sCVqS6CV',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\electron-to-chromium': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.electron-to-chromium-cpPNlry4',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\esbuild': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.esbuild-DagpiCnZ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.esbuild-et1vJr3b',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.esbuild.cmd-WaKlbQfA',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\esbuild.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.esbuild.ps1-iy98UhW8',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\escalade': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.escalade-SwQcTHqR',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\gensync': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.gensync-16UJCYuC',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\jsesc': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.jsesc-CBtM3TLl',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.jsesc-u07SfRq5',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.jsesc.cmd-q1TgGLh3',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\jsesc.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.jsesc.ps1-dDaiHvaC',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\json5': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.json5-XT8M9bkW',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.json5-qCQY0RfN',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.json5.cmd-AxblBlJf',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\json5.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.json5.ps1-aH6FVoCy',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lru-cache': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.lru-cache-Tcwx7w0x',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\ms': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.ms-GMxVZ7i5',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\node-releases': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.node-releases-5WdBF5bU',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\react-refresh': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.react-refresh-ozMhEkwS',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\rollup': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.rollup-Vpnpqk3x',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.rollup-XwpWFWdu',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.rollup.cmd-XN44AaIZ',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\rollup.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.rollup.ps1-jeNERB9B',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\semver': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.semver-Mw9KOCyG',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.semver-VH71yzK2',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.semver.cmd-51e3SBns',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.semver.ps1-gzIwyxPl',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\update-browserslist-db': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.update-browserslist-db-9d5YngwC',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.update-browserslist-db-vGCDWgqW',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.update-browserslist-db.cmd-HdIhI6b4',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\update-browserslist-db.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.update-browserslist-db.ps1-SyhiAbcA',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\vite': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.vite-4CTEItmu',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.vite-FHpvpXMi',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite.cmd': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.vite.cmd-qjA9z8Gp',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\vite.ps1': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.bin\\.vite.ps1-WQmfAuyW',
+414 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\yallist': 'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\.yallist-dDLrofdd'
+414 silly reify }
+415 silly audit bulk request {
+415 silly audit   'js-tokens': [ '4.0.0' ],
+415 silly audit   'loose-envify': [ '1.4.0' ],
+415 silly audit   'lucide-react': [ '0.468.0' ],
+415 silly audit   react: [ '18.3.1' ],
+415 silly audit   'react-dom': [ '18.3.1' ],
+415 silly audit   scheduler: [ '0.23.2' ],
+415 silly audit   '@vitejs/plugin-react': [ '6.0.2' ],
+415 silly audit   vite: [ '8.0.14' ],
+415 silly audit   '@rolldown/pluginutils': [ '1.0.1' ],
+415 silly audit   fsevents: [ '2.3.3' ],
+415 silly audit   lightningcss: [ '1.32.0' ],
+415 silly audit   picomatch: [ '4.0.4' ],
+415 silly audit   postcss: [ '8.5.15' ],
+415 silly audit   rolldown: [ '1.0.2' ],
+415 silly audit   tinyglobby: [ '0.2.16' ],
+415 silly audit   'detect-libc': [ '2.1.2' ],
+415 silly audit   'lightningcss-android-arm64': [ '1.32.0' ],
+415 silly audit   'lightningcss-darwin-arm64': [ '1.32.0' ],
+415 silly audit   'lightningcss-darwin-x64': [ '1.32.0' ],
+415 silly audit   'lightningcss-freebsd-x64': [ '1.32.0' ],
+415 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.32.0' ],
+415 silly audit   'lightningcss-linux-arm64-gnu': [ '1.32.0' ],
+415 silly audit   'lightningcss-linux-arm64-musl': [ '1.32.0' ],
+415 silly audit   'lightningcss-linux-x64-gnu': [ '1.32.0' ],
+415 silly audit   'lightningcss-linux-x64-musl': [ '1.32.0' ],
+415 silly audit   'lightningcss-win32-arm64-msvc': [ '1.32.0' ],
+415 silly audit   'lightningcss-win32-x64-msvc': [ '1.32.0' ],
+415 silly audit   nanoid: [ '3.3.12' ],
+415 silly audit   picocolors: [ '1.1.1' ],
+415 silly audit   'source-map-js': [ '1.2.1' ],
+415 silly audit   '@oxc-project/types': [ '0.132.0' ],
+415 silly audit   '@rolldown/binding-android-arm64': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-darwin-arm64': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-darwin-x64': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-freebsd-x64': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-arm-gnueabihf': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-arm64-gnu': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-arm64-musl': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-ppc64-gnu': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-s390x-gnu': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-x64-gnu': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-linux-x64-musl': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-openharmony-arm64': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-wasm32-wasi': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-win32-arm64-msvc': [ '1.0.2' ],
+415 silly audit   '@rolldown/binding-win32-x64-msvc': [ '1.0.2' ],
+415 silly audit   '@emnapi/core': [ '1.10.0' ],
+415 silly audit   '@emnapi/runtime': [ '1.10.0' ],
+415 silly audit   '@napi-rs/wasm-runtime': [ '1.1.4' ],
+415 silly audit   '@emnapi/wasi-threads': [ '1.2.1' ],
+415 silly audit   tslib: [ '2.8.1' ],
+415 silly audit   '@tybys/wasm-util': [ '0.10.2' ],
+415 silly audit   fdir: [ '6.5.0' ]
+415 silly audit }
+416 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-win32-arm64-msvc
+417 silly reify mark deleted [
+417 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-win32-arm64-msvc'
+417 silly reify ]
+418 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-wasm32-wasi
+419 silly reify mark deleted [
+419 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-wasm32-wasi'
+419 silly reify ]
+420 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@emnapi\core
+421 silly reify mark deleted [
+421 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@emnapi\\core'
+421 silly reify ]
+422 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@emnapi\runtime
+423 silly reify mark deleted [
+423 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@emnapi\\runtime'
+423 silly reify ]
+424 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@napi-rs\wasm-runtime
+425 silly reify mark deleted [
+425 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@napi-rs\\wasm-runtime'
+425 silly reify ]
+426 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\tslib
+427 silly reify mark deleted [
+427 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\tslib'
+427 silly reify ]
+428 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@emnapi\wasi-threads
+429 silly reify mark deleted [
+429 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@emnapi\\wasi-threads'
+429 silly reify ]
+430 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@tybys\wasm-util
+431 silly reify mark deleted [
+431 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@tybys\\wasm-util'
+431 silly reify ]
+432 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-openharmony-arm64
+433 silly reify mark deleted [
+433 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-openharmony-arm64'
+433 silly reify ]
+434 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-x64-musl
+435 silly reify mark deleted [
+435 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-x64-musl'
+435 silly reify ]
+436 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-x64-gnu
+437 silly reify mark deleted [
+437 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-x64-gnu'
+437 silly reify ]
+438 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-s390x-gnu
+439 silly reify mark deleted [
+439 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-s390x-gnu'
+439 silly reify ]
+440 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-ppc64-gnu
+441 silly reify mark deleted [
+441 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-ppc64-gnu'
+441 silly reify ]
+442 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-arm64-musl
+443 silly reify mark deleted [
+443 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-arm64-musl'
+443 silly reify ]
+444 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-arm64-gnu
+445 silly reify mark deleted [
+445 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-arm64-gnu'
+445 silly reify ]
+446 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-linux-arm-gnueabihf
+447 silly reify mark deleted [
+447 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-linux-arm-gnueabihf'
+447 silly reify ]
+448 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-freebsd-x64
+449 silly reify mark deleted [
+449 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-freebsd-x64'
+449 silly reify ]
+450 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-darwin-x64
+451 silly reify mark deleted [
+451 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-darwin-x64'
+451 silly reify ]
+452 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-darwin-arm64
+453 silly reify mark deleted [
+453 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-darwin-arm64'
+453 silly reify ]
+454 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\@rolldown\binding-android-arm64
+455 silly reify mark deleted [
+455 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\@rolldown\\binding-android-arm64'
+455 silly reify ]
+456 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-win32-arm64-msvc
+457 silly reify mark deleted [
+457 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-win32-arm64-msvc'
+457 silly reify ]
+458 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-linux-x64-musl
+459 silly reify mark deleted [
+459 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-linux-x64-musl'
+459 silly reify ]
+460 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-linux-x64-gnu
+461 silly reify mark deleted [
+461 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-linux-x64-gnu'
+461 silly reify ]
+462 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-linux-arm64-musl
+463 silly reify mark deleted [
+463 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-linux-arm64-musl'
+463 silly reify ]
+464 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-linux-arm64-gnu
+465 silly reify mark deleted [
+465 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-linux-arm64-gnu'
+465 silly reify ]
+466 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-linux-arm-gnueabihf
+467 silly reify mark deleted [
+467 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-linux-arm-gnueabihf'
+467 silly reify ]
+468 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-freebsd-x64
+469 silly reify mark deleted [
+469 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-freebsd-x64'
+469 silly reify ]
+470 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-darwin-x64
+471 silly reify mark deleted [
+471 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-darwin-x64'
+471 silly reify ]
+472 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-darwin-arm64
+473 silly reify mark deleted [
+473 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-darwin-arm64'
+473 silly reify ]
+474 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\lightningcss-android-arm64
+475 silly reify mark deleted [
+475 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\lightningcss-android-arm64'
+475 silly reify ]
+476 verbose reify failed optional dependency C:\Users\Asus\Downloads\newcarrental\frontend\node_modules\fsevents
+477 silly reify mark deleted [
+477 silly reify   'C:\\Users\\Asus\\Downloads\\newcarrental\\frontend\\node_modules\\fsevents'
+477 silly reify ]
+478 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+479 http cache @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz 0ms (cache hit)
+480 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 0ms (cache hit)
+481 http cache @rolldown/binding-win32-x64-msvc@https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.0.2.tgz 0ms (cache hit)
+482 http cache @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.2.tgz 0ms (cache hit)
+483 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz 0ms (cache hit)
+484 http cache @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-1.10.0.tgz 0ms (cache hit)
+485 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+486 http cache @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.1.4.tgz 0ms (cache hit)
+487 http cache lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.32.0.tgz 0ms (cache hit)
+488 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.16.tgz 0ms (cache hit)
+489 http cache @vitejs/plugin-react@https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.0.2.tgz 0ms (cache hit)
+490 http cache @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz 0ms (cache hit)
+491 http cache @oxc-project/types@https://registry.npmjs.org/@oxc-project/types/-/types-0.132.0.tgz 0ms (cache hit)
+492 http cache rolldown@https://registry.npmjs.org/rolldown/-/rolldown-1.0.2.tgz 0ms (cache hit)
+493 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz 0ms (cache hit)
+494 http cache vite@https://registry.npmjs.org/vite/-/vite-8.0.14.tgz 0ms (cache hit)
+495 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.32.0.tgz 0ms (cache hit)
+496 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+497 silly tarball no local data for @emnapi/wasi-threads@https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz. Extracting by manifest.
+498 silly tarball no local data for @rolldown/binding-win32-x64-msvc@https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.0.2.tgz. Extracting by manifest.
+499 silly tarball no local data for @tybys/wasm-util@https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.2.tgz. Extracting by manifest.
+500 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz. Extracting by manifest.
+501 silly tarball no local data for @emnapi/core@https://registry.npmjs.org/@emnapi/core/-/core-1.10.0.tgz. Extracting by manifest.
+502 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+503 silly tarball no local data for @napi-rs/wasm-runtime@https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.1.4.tgz. Extracting by manifest.
+504 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.32.0.tgz. Extracting by manifest.
+505 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.16.tgz. Extracting by manifest.
+506 silly tarball no local data for @vitejs/plugin-react@https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.0.2.tgz. Extracting by manifest.
+507 silly tarball no local data for @rolldown/pluginutils@https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz. Extracting by manifest.
+508 silly tarball no local data for @oxc-project/types@https://registry.npmjs.org/@oxc-project/types/-/types-0.132.0.tgz. Extracting by manifest.
+509 silly tarball no local data for rolldown@https://registry.npmjs.org/rolldown/-/rolldown-1.0.2.tgz. Extracting by manifest.
+510 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz. Extracting by manifest.
+511 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-8.0.14.tgz. Extracting by manifest.
+512 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.32.0.tgz. Extracting by manifest.
+513 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.16.tgz 204ms (cache miss)
+514 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 291ms (cache miss)
+515 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 295ms (cache miss)
+516 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.4.tgz 385ms (cache miss)
+517 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 518ms
+518 silly audit report {}
+519 http fetch GET 200 https://registry.npmjs.org/@emnapi/core/-/core-1.10.0.tgz 658ms (cache miss)
+520 http fetch GET 200 https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz 721ms (cache miss)
+521 http fetch GET 200 https://registry.npmjs.org/@oxc-project/types/-/types-0.132.0.tgz 721ms (cache miss)
+522 http fetch GET 200 https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.0.2.tgz 924ms (cache miss)
+523 http fetch GET 200 https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.2.tgz 959ms (cache miss)
+524 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.32.0.tgz 1043ms (cache miss)
+525 http fetch GET 200 https://registry.npmjs.org/rolldown/-/rolldown-1.0.2.tgz 1099ms (cache miss)
+526 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-8.0.14.tgz 1135ms (cache miss)
+527 http fetch GET 200 https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.1.4.tgz 1238ms (cache miss)
+528 http fetch GET 200 https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz 1290ms (cache miss)
+529 http fetch GET 200 https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz 1339ms (cache miss)
+530 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.32.0.tgz 3175ms (cache miss)
+531 http fetch GET 200 https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.0.2.tgz 5990ms (cache miss)
+532 silly ADD node_modules/fdir
+533 silly ADD
+534 silly ADD
+535 silly ADD
+536 silly ADD
+537 silly ADD
+538 silly ADD
+539 silly ADD node_modules/@rolldown/binding-win32-x64-msvc
+540 silly ADD
+541 silly ADD
+542 silly ADD
+543 silly ADD
+544 silly ADD
+545 silly ADD
+546 silly ADD
+547 silly ADD
+548 silly ADD
+549 silly ADD
+550 silly ADD
+551 silly ADD
+552 silly ADD
+553 silly ADD
+554 silly ADD node_modules/@oxc-project/types
+555 silly ADD node_modules/lightningcss-win32-x64-msvc
+556 silly ADD
+557 silly ADD
+558 silly ADD
+559 silly ADD
+560 silly ADD
+561 silly ADD
+562 silly ADD
+563 silly ADD
+564 silly ADD
+565 silly ADD
+566 silly ADD node_modules/detect-libc
+567 silly ADD node_modules/tinyglobby
+568 silly ADD node_modules/rolldown
+569 silly ADD node_modules/picomatch
+570 silly ADD node_modules/lightningcss
+571 silly ADD
+572 silly REMOVE node_modules/yallist
+573 silly CHANGE node_modules/vite
+574 silly REMOVE node_modules/update-browserslist-db
+575 silly REMOVE node_modules/semver
+576 silly REMOVE node_modules/rollup
+577 silly REMOVE node_modules/react-refresh
+578 silly REMOVE node_modules/node-releases
+579 silly REMOVE node_modules/ms
+580 silly REMOVE node_modules/lru-cache
+581 silly REMOVE node_modules/json5
+582 silly REMOVE node_modules/jsesc
+583 silly REMOVE node_modules/gensync
+584 silly REMOVE node_modules/escalade
+585 silly REMOVE node_modules/esbuild
+586 silly REMOVE node_modules/electron-to-chromium
+587 silly REMOVE node_modules/debug
+588 silly REMOVE node_modules/convert-source-map
+589 silly REMOVE node_modules/caniuse-lite
+590 silly REMOVE node_modules/browserslist
+591 silly REMOVE node_modules/baseline-browser-mapping
+592 silly CHANGE node_modules/@vitejs/plugin-react
+593 silly REMOVE node_modules/@types/estree
+594 silly REMOVE node_modules/@types/babel__traverse
+595 silly REMOVE node_modules/@types/babel__template
+596 silly REMOVE node_modules/@types/babel__generator
+597 silly REMOVE node_modules/@types/babel__core
+598 silly REMOVE node_modules/@rollup/rollup-win32-x64-msvc
+599 silly REMOVE node_modules/@rollup/rollup-win32-x64-gnu
+600 silly CHANGE node_modules/@rolldown/pluginutils
+601 silly REMOVE node_modules/@jridgewell/trace-mapping
+602 silly REMOVE node_modules/@jridgewell/sourcemap-codec
+603 silly REMOVE node_modules/@jridgewell/resolve-uri
+604 silly REMOVE node_modules/@jridgewell/remapping
+605 silly REMOVE node_modules/@jridgewell/gen-mapping
+606 silly REMOVE node_modules/@esbuild/win32-x64
+607 silly REMOVE node_modules/@babel/types
+608 silly REMOVE node_modules/@babel/traverse
+609 silly REMOVE node_modules/@babel/template
+610 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-source
+611 silly REMOVE node_modules/@babel/plugin-transform-react-jsx-self
+612 silly REMOVE node_modules/@babel/parser
+613 silly REMOVE node_modules/@babel/helpers
+614 silly REMOVE node_modules/@babel/helper-validator-option
+615 silly REMOVE node_modules/@babel/helper-validator-identifier
+616 silly REMOVE node_modules/@babel/helper-string-parser
+617 silly REMOVE node_modules/@babel/helper-plugin-utils
+618 silly REMOVE node_modules/@babel/helper-module-transforms
+619 silly REMOVE node_modules/@babel/helper-module-imports
+620 silly REMOVE node_modules/@babel/helper-globals
+621 silly REMOVE node_modules/@babel/helper-compilation-targets
+622 silly REMOVE node_modules/@babel/generator
+623 silly REMOVE node_modules/@babel/core
+624 silly REMOVE node_modules/@babel/compat-data
+625 silly REMOVE node_modules/@babel/code-frame
+626 verbose cwd C:\Users\Asus\Downloads\newcarrental\frontend
+627 verbose os Windows_NT 10.0.26200
+628 verbose node v22.13.1
+629 verbose npm  v10.9.2
+630 verbose exit 0
+631 info ok
